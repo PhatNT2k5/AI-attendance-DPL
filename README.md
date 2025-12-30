@@ -2,7 +2,7 @@
 
 ## Description
 
-This repository provides a simple and customizable Login System built with Python and HTML. The project is designed to help developers quickly integrate user authentication features into their web applications. By leveraging Python for backend logic and HTML for frontend design, this system offers a user-friendly interface and secure authentication workflow.
+This repository provides a simple and customizable Login System with anti spoofing built with Python and HTML. The project is designed to help developers quickly integrate user authentication features into their web applications. By leveraging Python for backend logic and HTML for frontend design, this system offers a user-friendly interface and secure authentication workflow.
 
 ## Features
 
